@@ -1,7 +1,6 @@
-from pprint import pp
-
-
 class Employee:
+    CONTRACT_TYPES = ["Fulltime", "Parttime", "Freelance", "Internship"]
+
     def __init__(self, first_name, last_name, salary, gender, phone_number):
         self.first_name = first_name
         self.last_name = last_name
@@ -99,7 +98,7 @@ classroom_manager.add_employee(instructor3)
 print(classroom_manager.list_employees())
 
 # remove employee
-classroom_manager.remove_employee(instructor2)
+# classroom_manager.remove_employee(instructor2)
 
 
-print(classroom_manager.list_employees())
+# print(classroom_manager.list_employees())
